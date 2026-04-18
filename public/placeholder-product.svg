@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#FDF8F0"/>
+  <rect x="1" y="1" width="398" height="498" rx="8" stroke="#F5E6D3" stroke-width="2" fill="none"/>
+  <!-- Saree/fabric icon -->
+  <g transform="translate(140, 160)">
+    <path d="M60 0 C60 0, 120 20, 120 60 C120 100, 80 120, 60 140 C40 120, 0 100, 0 60 C0 20, 60 0, 60 0Z" fill="#F5D5A0" stroke="#D4A054" stroke-width="2"/>
+    <path d="M60 20 C60 20, 100 35, 100 60 C100 85, 75 100, 60 115 C45 100, 20 85, 20 60 C20 35, 60 20, 60 20Z" fill="#EDBE7A" stroke="#C89545" stroke-width="1.5"/>
+    <path d="M60 45 C60 45, 80 52, 80 62 C80 72, 68 80, 60 87 C52 80, 40 72, 40 62 C40 52, 60 45, 60 45Z" fill="#D4A054"/>
+    <!-- Decorative lines -->
+    <line x1="40" y1="55" x2="80" y2="55" stroke="#C89545" stroke-width="1" opacity="0.5"/>
+    <line x1="35" y1="70" x2="85" y2="70" stroke="#C89545" stroke-width="1" opacity="0.5"/>
+    <line x1="40" y1="85" x2="80" y2="85" stroke="#C89545" stroke-width="1" opacity="0.5"/>
+  </g>
+  <!-- Text -->
+  <text x="200" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#B8860B" font-weight="500">Product Image</text>
+  <text x="200" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4A054">Coming Soon</text>
+</svg>
